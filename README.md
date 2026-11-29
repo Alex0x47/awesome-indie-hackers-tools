@@ -37,6 +37,8 @@ You can submit any tool that you think can be useful for the community, wether i
 - [Networking and Community Building](#networking-and-community-building)
 
 ## AI
+- [Agent Barn](https://agentbarn.dev) - Open-source (Apache-2.0) control plane for AI agents, self-hosted on your own Kubernetes.
+
 - [Junia](https://www.junia.ai/?via=alexandre) - Generate High Ranking AI Content In Minutes.
 
 - [Astronuts](https://www.astronuts.io/) - AI for automated code reviews and error resolutions.
