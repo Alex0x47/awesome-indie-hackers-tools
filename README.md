@@ -165,6 +165,8 @@ You can submit any tool that you think can be useful for the community, wether i
 - [ByeDispute](https://byedispute.com?via=3ph7mfsonhqwk6iar9lj) - Monitors Stripe activity to prevent fraudulent transactions.
 
 ## Boilerplates
+- [Zelo](https://github.com/JinPen-G/Zelo) - MIT-licensed NestJS and React SaaS foundation with multi-tenancy, role permissions, subscriptions and pluggable business cores.
+
 - [Boilermates](https://boilermat.es/) - Directory of boilerplates, includes discount codes.
 
 - [ChromeKit](https://www.chromekit.dev/) - Start developing your chrome extension with modern tools like ReactJS, TailwindCSS.
