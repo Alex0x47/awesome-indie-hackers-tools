@@ -210,6 +210,7 @@ Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 
 ## Hosting and Cloud
 
+- [Sandscale](https://sandscale.dev) - Cloud environments for coding agents, with up to 30 per developer and up to 16 cores and 32 GB each.
 - [Static](https://static.app/) - One-click hosting solution for your static website
 
 ## Legal and Compliance
