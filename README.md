@@ -84,6 +84,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [colorsandfonts](https://www.colorsandfonts.com/) - Color & typography tools for web developers & digital designers.
 
+- [Pik](https://actnow.dev/pik) - Native macOS color picker, palette manager, and contrast checker with instant HEX/RGB/HSL/OKLCH copy (15-day free trial, one-time purchase, beta).
+
 - [QRCode.ing](https://www.qrcode.ing/) - Unique & Artistic QR Code Generator.
 
 - [CharmUI](https://charmui.com/) - Beautiful production-ready components built with React and Tailwind CSS.
