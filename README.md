@@ -208,6 +208,8 @@ Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 
 - [Tiny Startups](https://www.tinystartups.com/) - Discover the hottest 🔥 Tiny Startups.
 
+- [FreeAIFind](https://freeaifind.com/) - Curated directory of 241+ verified free, no-signup, and no-credit-card AI tools tracked via automated anti-paywall checks.
+
 ## Hosting and Cloud
 
 - [Static](https://static.app/) - One-click hosting solution for your static website
