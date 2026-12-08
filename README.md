@@ -164,6 +164,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [ByeDispute](https://byedispute.com?via=3ph7mfsonhqwk6iar9lj) - Monitors Stripe activity to prevent fraudulent transactions.
 
+- [IMBA Wallet](https://imbawallet.com/) - Instant USDT-funded virtual Visa/Mastercard cards (Apple/Google Pay), 150+ country travel eSIMs, and B2B Ed25519 API/MCP for indie makers & AI agents.
+
 ## Boilerplates
 - [Boilermates](https://boilermat.es/) - Directory of boilerplates, includes discount codes.
 
