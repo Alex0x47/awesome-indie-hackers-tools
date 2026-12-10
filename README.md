@@ -98,6 +98,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Coolors](https://coolors.co/?ref=664f2bc224253d000be6c2af) - Create the perfect color palette with Coolors.
 
+- [LaunchReel](https://suyuelab.com/launchreel/?ref=awesome_list) - Browser-native, zero-upload 3D product demo video studio powered by WebCodecs (3D perspective camera, speed ramps, anchored callouts). Free 720p30 export, Pro one-time $7.90.
+
 ## Optimization
 - [Tiny Img](https://tinyimg.cc/) - Reduce image file size by up to 80% without compromising quality.
 
