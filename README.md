@@ -159,6 +159,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Competitor Research](https://www.competitoresearch.com/) - Get the most important information about your competitors
 
+- [Leadsets](https://www.leadsets.ai/) - B2B people and company search, contact enrichment and work-email verification over a REST API and a remote MCP server. Free plan, paid plans from $29/mo.
+
 ## Finance and Payment
 - [Zenvoice](https://zenvoice.io/) - Allows customers to generate, edit and download their Stripe invoices.
 
