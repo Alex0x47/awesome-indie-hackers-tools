@@ -43,6 +43,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Adsby](https://adsby.co/) - Your AI Co-Pilot for Google Ads.
 
+- [Muart API](https://muart.ai/) - Unified pay-as-you-go multimodal AI API gateway and remote MCP server for indie hackers integrating image, video, and speech models.
+
 - [SharpAPI](https://sharpapi.com/ref/sharpapi_pssh8y3b) - Automate with AI in just two lines of code.
 
 - [MakeLanding](https://makelanding.ai/?via=70wlhphph5aec8bxebe9) - MakeLanding uses AI to make a beautiful landing page in seconds!
