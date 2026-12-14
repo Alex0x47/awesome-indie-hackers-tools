@@ -52,6 +52,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Pirsch Analytics](https://pirsch.io/) - Privacy-friendly web analytics made and hosted in Germany.
 
+- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Cookieless website analytics with custom events and goals. The free plan covers one site and 10,000 page views and events per month.
+
 ## Development
 ### Web development
 - [StablePush](https://stablepush.dev/) - The CI/CD tool that ensures your site complies with SEO and accessibility standards
