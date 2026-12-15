@@ -133,6 +133,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Outblog](https://outblog.me/) - Build the perfect blog for your SaaS
 
+- [AppLaunchFlow](https://applaunchflow.com) - AI tool to create store-ready App Store & Google Play screenshots, promo videos and ASO metadata in minutes. Freemium.
+
 ## SEO
 - [SEO Programming](https://seo-programming.com/) - Improve your SEO with code thanks to programmatic SEO.
 
