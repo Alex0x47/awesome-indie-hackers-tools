@@ -133,6 +133,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Outblog](https://outblog.me/) - Build the perfect blog for your SaaS
 
+- [Creator Rate Desk](https://creator-calc-hub.vercel.app/?utm_source=awesome-indie-hackers-tools&utm_medium=directory&utm_campaign=cch-20261216) - A free rate desk for creators: ten in-browser calculators for sponsorship and newsletter rates, YouTube RPM and engagement, freelance rate, payout fees and AI API cost, and the same numbers build the media kit, quote and pitch email.
+
 ## SEO
 - [SEO Programming](https://seo-programming.com/) - Improve your SEO with code thanks to programmatic SEO.
 
