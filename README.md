@@ -74,6 +74,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Hydrozen.io](https://hydrozen.io/) - Hydrozen helps you monitor the availability of your websites
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local production-hygiene gate for AI coding agents and CI (secrets, risky commands, lint/typecheck/tests, MCP server).
+
 ### Mobile development
 - [SwiftyLaunch](https://swiftylaun.ch/?ref=algsy) - Launch your million-dollar iOS App in days, not weeks.
 
