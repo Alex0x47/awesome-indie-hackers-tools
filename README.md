@@ -162,7 +162,7 @@ You can submit any tool that you think can be useful for the community, wether i
 ## Finance and Payment
 - [Zenvoice](https://zenvoice.io/) - Allows customers to generate, edit and download their Stripe invoices.
 
-- [SmartBizCalc](https://smartbizcalc.com) - 280+ free business calculators for indie builders: pricing, tax, payroll, break-even, contractor costs, and more.
+- [SmartBizCalc](https://smartbizcalc.com) - 700+ free calculators for indie founders and small business owners: break-even, pricing, payroll tax, self-employment tax, profit margin, and S-corp savings. No signup.
 
 - [ByeDispute](https://byedispute.com?via=3ph7mfsonhqwk6iar9lj) - Monitors Stripe activity to prevent fraudulent transactions.
 
