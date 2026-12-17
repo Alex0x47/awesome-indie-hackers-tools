@@ -211,6 +211,7 @@ Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 ## Hosting and Cloud
 
 - [Static](https://static.app/) - One-click hosting solution for your static website
+- [AnyShare](https://anyshare.ai/) - Drop a file, folder or zip and get a shareable page in seconds, no signup needed
 
 ## Legal and Compliance
 
