@@ -134,6 +134,8 @@ You can submit any tool that you think can be useful for the community, wether i
 - [Outblog](https://outblog.me/) - Build the perfect blog for your SaaS
 
 ## SEO
+
+- [LaunchFilter](https://launchfilter.com) - Filter 400+ AI & SaaS launch directories by DR, traffic, and no-badge policies to plan your launch distribution.
 - [SEO Programming](https://seo-programming.com/) - Improve your SEO with code thanks to programmatic SEO.
 
 - [Meta Explorer](https://www.metaexplorer.co/) - Meta Explorer is a free chrome extension that allows you to check SEO meta tags of any site.
