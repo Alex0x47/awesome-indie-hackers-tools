@@ -158,6 +158,8 @@ You can submit any tool that you think can be useful for the community, wether i
 - [SureMeet](https://suremeet.io/) - Calendly integration that prevents no-shows
 
 - [Competitor Research](https://www.competitoresearch.com/) - Get the most important information about your competitors
+- [traxy](https://traxy.ai/) - AI GTM engine for B2B teams: find people who match your ideal customer profile and run LinkedIn and email outbound, with every message requiring your approval.
+
 
 ## Finance and Payment
 - [Zenvoice](https://zenvoice.io/) - Allows customers to generate, edit and download their Stripe invoices.
