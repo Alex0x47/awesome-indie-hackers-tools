@@ -10,6 +10,8 @@
 
 Awesome Indie Dev Tools is a directory that lists tools and products useful for indie developers, to help them grow their own products.
 
+- [IsDownNow](https://isdownnow.com/) - Free real-time website status checker and live outage monitor for 3,226+ services with zero login required.
+
 ## Contributing
 
 You can submit any tool that you think can be useful for the community, wether it's yours or not, by creating a PR or by submitting it to the [Indie Dev Tools Directory](https://indiedev.tools/). It'll be added on both platforms.
