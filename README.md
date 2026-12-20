@@ -105,6 +105,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [SpeedMeter](https://www.speedmeter.app/) - Analyze your website performance and make it faster today
 
+- [Complaint Radar](https://mytab0r.github.io/complaint-radar/) - Free teardowns of 1-2 star App Store reviews by niche (AI video/UGC editors, AI calorie/macro trackers, social schedulers): 28 pain themes with shares and quotes. Free HTML+PDF samples, full ranked report $29 per niche.
+
 ## Productivity
 - [Daito Authenticator](https://www.daito.io?fpr=ey6wu) - Daito's web-based 2FA authenticator lets you securely share 2FA across teams. Access anywhere without phones.
 
