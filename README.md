@@ -191,6 +191,7 @@ You can submit any tool that you think can be useful for the community, wether i
 Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 
 - [NextJSDirectory](https://www.nextjsdirectory.com/?aff=KeBrq) - NextJSDirectory is a boilerplate with all you need to quickly build a directory
+- [Supastack](https://supastack.dev) - AI SaaS starter kit for Next.js / TanStack Start web, Expo iOS/Android mobile, Tauri desktop, and browser extension on one backend with auth, 8 billing providers, and AI usage budgets.
 
 ## Launch
 - [Product Hunt](https://www.producthunt.com/) - Platform that lets users share and discover new products.
