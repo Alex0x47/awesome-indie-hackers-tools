@@ -50,6 +50,8 @@ You can submit any tool that you think can be useful for the community, wether i
 ## Analytics and Data
 - [Plausible](https://plausible.io/) - Privacy friendly alternative to Google Analytics.
 
+- [WouldPay Radar](https://wtp.dsh-yi.us.ci/) - Searchable dataset of 2,151 first-person willingness-to-pay statements from 2026 Hacker News comments, linked back to each source; paid niche evidence reports.
+
 - [Pirsch Analytics](https://pirsch.io/) - Privacy-friendly web analytics made and hosted in Germany.
 
 ## Development
