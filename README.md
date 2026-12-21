@@ -37,6 +37,8 @@ You can submit any tool that you think can be useful for the community, wether i
 - [Networking and Community Building](#networking-and-community-building)
 
 ## AI
+
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) - Apache-2.0 add-on for self-hosted SGLang serving on NVIDIA CUDA. In a matched Qwen3.8-27B NVFP4 benchmark on Jetson Thor, throughput rose from 81.24 to 91.48 aggregate output tok/s at four concurrent requests, with 20/20 exact greedy outputs.
 - [Junia](https://www.junia.ai/?via=alexandre) - Generate High Ranking AI Content In Minutes.
 
 - [Astronuts](https://www.astronuts.io/) - AI for automated code reviews and error resolutions.
