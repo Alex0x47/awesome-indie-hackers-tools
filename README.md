@@ -149,6 +149,8 @@ You can submit any tool that you think can be useful for the community, wether i
 ## Business and Sales
 - [Lite Feedback](https://litefeedback.com/) - Add a powerful popup feedback to your website with a single line  of code and get notifications  right away.
 
+- [CRM for Agents](https://crmforagents.ai) - AI-native CRM for agents and sales teams to manage leads and automate follow-ups.
+
 - [SalesPopup](https://SalesPopup.io) - Increase your sales easily by showing recent transactions in a customizable popup users will trust.
 
 - [PoopUp](https://poopup.co/) - Show customized wake-up call popups on your web page.
