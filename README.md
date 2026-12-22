@@ -52,6 +52,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Pirsch Analytics](https://pirsch.io/) - Privacy-friendly web analytics made and hosted in Germany.
 
+- [Wildcard](https://trywildcard.ai/) - Identifies the humans and AI agents visiting your website and shows which pages they view.
+
 ## Development
 ### Web development
 - [StablePush](https://stablepush.dev/) - The CI/CD tool that ensures your site complies with SEO and accessibility standards
