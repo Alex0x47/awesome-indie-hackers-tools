@@ -132,6 +132,7 @@ You can submit any tool that you think can be useful for the community, wether i
 - [FAQ popup](https://www.faqpopup.com/) - Maximize Conversion Rates with Proactive FAQs
 
 - [Outblog](https://outblog.me/) - Build the perfect blog for your SaaS
+- [DigiFolio](https://digifolio.in) - Turn your resume into a shareable profile  link  with  QR  and  NFC  card,  lead  capture  and  analytics.
 
 ## SEO
 - [SEO Programming](https://seo-programming.com/) - Improve your SEO with code thanks to programmatic SEO.
