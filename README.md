@@ -159,6 +159,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Competitor Research](https://www.competitoresearch.com/) - Get the most important information about your competitors
 
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), and 2-way Attio/HubSpot CRM sync (try free with 50 credits).
+
 ## Finance and Payment
 - [Zenvoice](https://zenvoice.io/) - Allows customers to generate, edit and download their Stripe invoices.
 
