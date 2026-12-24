@@ -146,6 +146,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Rank on Bing](https://rankonbing.com/) - Automatically rank your pages on Bing within a few hours, get traffic instantly
 
+- [Am I the Answer](https://amitheanswer.com/) - Check whether ChatGPT, Perplexity, Google AI Overviews and Claude name your business for the questions your customers ask.
+
 ## Business and Sales
 - [Lite Feedback](https://litefeedback.com/) - Add a powerful popup feedback to your website with a single line  of code and get notifications  right away.
 
