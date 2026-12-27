@@ -129,6 +129,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Poper](https://www.poper.ai/?ref=alexandre) - Create Smart Popups with AI and Increase Engagement
 
+- [Sofia](https://www.sofia-post.com/en) - Turn a product demo clip into a social post, edit the caption and schedule it from WhatsApp.
+
 - [FAQ popup](https://www.faqpopup.com/) - Maximize Conversion Rates with Proactive FAQs
 
 - [Outblog](https://outblog.me/) - Build the perfect blog for your SaaS
