@@ -158,6 +158,7 @@ You can submit any tool that you think can be useful for the community, wether i
 - [SureMeet](https://suremeet.io/) - Calendly integration that prevents no-shows
 
 - [Competitor Research](https://www.competitoresearch.com/) - Get the most important information about your competitors
+- [LinkedCamp](https://www.linkedcamp.com/mcp) - LinkedIn and email outreach with a remote MCP server for campaigns, leads, replies and reports.
 
 ## Finance and Payment
 - [Zenvoice](https://zenvoice.io/) - Allows customers to generate, edit and download their Stripe invoices.
