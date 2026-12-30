@@ -164,6 +164,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [ByeDispute](https://byedispute.com?via=3ph7mfsonhqwk6iar9lj) - Monitors Stripe activity to prevent fraudulent transactions.
 
+- [QuickInvoice](https://htmlpreview.github.io/?https://raw.githubusercontent.com/mindtrickzz/autonoom-1/main/docs/index.html) - Free 100% offline single-file HTML/PDF invoice and quote generator for freelancers (EUR/USD/GBP, VAT, zero signup, zero watermark).
+
 ## Boilerplates
 - [Boilermates](https://boilermat.es/) - Directory of boilerplates, includes discount codes.
 
