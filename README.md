@@ -215,6 +215,7 @@ Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 ## Legal and Compliance
 
 - [GDPRValidator](https://gdprvalidator.eu/) - Test your website compliance with GDPR in seconds, for free.
+- [TareLedger](https://tareledger.crisplo.com/) - Free browser-local EU PPWR & packaging EPR weight calculator (Germany LUCID, France CITEO, EU-27) for cross-border Shopify & WooCommerce stores.
 
 ## Customer Service
 
