@@ -53,6 +53,8 @@ You can submit any tool that you think can be useful for the community, wether i
 - [Pirsch Analytics](https://pirsch.io/) - Privacy-friendly web analytics made and hosted in Germany.
 
 ## Development
+- [Unity Text Extractor](https://unitytextextractor.tech/) - Extract all player-visible text from a Unity project into a CSV for game localization, then import translations back via Unity Localization or I2.
+
 ### Web development
 - [StablePush](https://stablepush.dev/) - The CI/CD tool that ensures your site complies with SEO and accessibility standards
 
