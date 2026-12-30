@@ -47,6 +47,10 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [MakeLanding](https://makelanding.ai/?via=70wlhphph5aec8bxebe9) - MakeLanding uses AI to make a beautiful landing page in seconds!
 
+- [VidTidy](https://vidtidy.cn) - AI toolkit (14 tools) to clean your own videos: hardcoded subtitle/watermark removal, foreign-subtitle replacement, HD restoration and transcripts; API and remote MCP, 50 free credits on signup.
+
+- [TokenFind](https://tokenfind.cn) - Directory comparing free AI API credits and LLM API prices across providers, with claim guides; prices per official sites.
+
 ## Analytics and Data
 - [Plausible](https://plausible.io/) - Privacy friendly alternative to Google Analytics.
 
