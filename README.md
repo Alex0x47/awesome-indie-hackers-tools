@@ -214,6 +214,7 @@ Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 
 ## Legal and Compliance
 
+- [ACRDraft](https://acrdraft.crisplo.com/) - Free local-first WCAG 2.1 AA accessibility scanner (Chrome & Edge) and VPAT® 2.5 ACR drafting workbench for ADA Title II / Section 508.
 - [GDPRValidator](https://gdprvalidator.eu/) - Test your website compliance with GDPR in seconds, for free.
 
 ## Customer Service
