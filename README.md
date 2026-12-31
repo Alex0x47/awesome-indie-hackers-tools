@@ -133,6 +133,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Outblog](https://outblog.me/) - Build the perfect blog for your SaaS
 
+- [AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio) - Turn product photos into 9:16 video ads (80+ formats with packaging-text verification) and scripts into vertical short dramas with 3-view casting sheets.
+
 ## SEO
 - [SEO Programming](https://seo-programming.com/) - Improve your SEO with code thanks to programmatic SEO.
 
