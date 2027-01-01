@@ -194,6 +194,7 @@ Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 
 ## Launch
 - [Product Hunt](https://www.producthunt.com/) - Platform that lets users share and discover new products.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 
 - [Uneed](https://uneed.best?aff=KeBrq) - Launch platform for your products, Product Hunt alternative.
 
