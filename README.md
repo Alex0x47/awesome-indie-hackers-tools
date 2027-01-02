@@ -133,6 +133,8 @@ You can submit any tool that you think can be useful for the community, wether i
 
 - [Outblog](https://outblog.me/) - Build the perfect blog for your SaaS
 
+- [SteamPageAudit](https://steampageaudit.com/tools/steam-wishlist-deletions) - Free Steam wishlist deletion-rate calculator for indie game developers.
+
 ## SEO
 - [SEO Programming](https://seo-programming.com/) - Improve your SEO with code thanks to programmatic SEO.
 
