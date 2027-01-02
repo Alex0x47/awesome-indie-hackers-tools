@@ -161,6 +161,7 @@ You can submit any tool that you think can be useful for the community, wether i
 
 ## Finance and Payment
 - [Zenvoice](https://zenvoice.io/) - Allows customers to generate, edit and download their Stripe invoices.
+- [ZeroRail Edge](https://zerorail-demo.cojenapps.workers.dev/) - Cloudflare Workers + D1 license verification & migration toolkit (non-MoR; pairs with Stripe, Polar, or Gumroad webhooks) with a free zero-upload Lemon Squeezy CSV-to-D1 wizard and ES256 offline verification.
 
 - [ByeDispute](https://byedispute.com?via=3ph7mfsonhqwk6iar9lj) - Monitors Stripe activity to prevent fraudulent transactions.
 
