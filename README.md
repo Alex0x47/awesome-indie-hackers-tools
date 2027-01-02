@@ -203,6 +203,7 @@ Skip weeks of development with 7 prebuilt AI-ready Nextjs & Supabase apps
 
 ## Directories
 - [AI Directories](https://aidirectori.es/?via=sdlvukfr1vvk00etygw3) - Directory of AI directories (+100 listed).
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing, 5-point leak audits, and free verified vendor claims.
 
 - [Quicklisting](https://quicklist.ing/?gr_pk=jdLY) - Submit your software startup to +200 directories and reach +23M monthly users.
 
